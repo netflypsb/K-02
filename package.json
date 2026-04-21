@@ -1,0 +1,26 @@
+{
+  "name": "citation-verifier-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for verifying references and citations using Playwright headless browser automation",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "citation-verifier-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
